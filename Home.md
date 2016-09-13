@@ -1,1 +1,1 @@
-Welcome to the php-router wiki!
+Welcome to the Slim Router wiki!
