@@ -1,1 +1,1 @@
-Welcome to the Slim Router wiki!
+Welcome to the EasyRouter wiki!
